@@ -4,14 +4,14 @@ https://community.adobe.com/t5/illustrator/how-to-find-gap-tolerance-which-is-in
 
 
 
-Reply:
-I can't figure out the cause of the error.
-The data seems to be in a special state.
+Reply:  
+I can't figure out the cause of the error.  
+The data seems to be in a special state.  
 
-Please note that the script is distributed "as is".
+Please note that the script is distributed "as is".  
 (Based on its license.)
 
-I will delete this page that you created
-later
-as it is not an appropriate field for the wiki.
+I will delete this page that you created  
+later  
+as it is not an appropriate field for the wiki.  
 shspage
