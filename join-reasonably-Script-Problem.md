@@ -19,4 +19,4 @@ shspage
 
 
 Iman:
-Okay, thank you for you time. But where can I ask this question? (I attached the file to that discusstion in adobe community. Can you check that please?)
+Okay, thank you for your time. But where can I ask this question? (I attached the file to that discusstion in adobe community. Can you check that please?)
